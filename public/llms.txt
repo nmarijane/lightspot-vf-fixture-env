@@ -1,0 +1,15 @@
+# Atelier du Verre
+
+> Un atelier artisanal français spécialisé dans les créations en verre soufflé et les cours de découverte de cet art ancestral.
+
+## Sections principales
+
+- Accueil : /
+  Présentation de l'atelier artisanal et de nos créations en verre
+
+- Catalogue : /catalog/vase-soleil, /catalog/coupe-azur
+  Nos créations artisanales en verre soufflé
+
+## À propos
+
+Nous sommes un atelier artisanal passionné par le travail du verre depuis plusieurs années. Nous proposons des créations uniques en verre soufflé ainsi que des cours pour découvrir cet art.
