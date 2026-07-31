@@ -1,0 +1,16 @@
+# Atelier du Verre
+
+> Artisan glassworks studio offering handcrafted glass creations and glassblowing workshops
+
+## About
+
+Atelier du Verre is a French artisanal glass studio specializing in handcrafted glass creations. We offer both custom glass pieces and educational glassblowing courses for enthusiasts.
+
+## Products
+
+- Vase Soleil: handcrafted glass vase
+- Coupe Azur: artisanal glass bowl
+
+## Contact
+
+For workshop information and custom orders, please visit our website or contact our passionate team at our studio.
