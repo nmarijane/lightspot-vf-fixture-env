@@ -1,0 +1,12 @@
+# Atelier du Verre
+
+> Atelier artisanal de création et soufflage du verre
+
+## Pages principales
+
+- Accueil: Présentation de l'atelier et cours de soufflage du verre
+- Catalogue: Vase Soleil, Coupe Azur
+
+## À propos
+
+Atelier du Verre est un atelier artisanal spécialisé dans la création d'objets en verre. Nous proposons des créations uniques en verre soufflé ainsi que des cours pour découvrir les techniques de soufflage du verre.
