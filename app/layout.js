@@ -2,6 +2,7 @@
 // aucune meta description.
 export const metadata = {
   title: "Accueil",
+  description: "Atelier du Verre : créations artisanales en verre soufflé et cours de soufflage. Découvrez notre savoir-faire et nos œuvres uniques réalisées avec passion.",
 };
 
 export default function RootLayout({ children }) {
